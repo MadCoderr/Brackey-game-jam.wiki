@@ -8,9 +8,9 @@
 
 ## The easy, simple way!
 
-1. Make a **ACCOUNT **on github.com, AKA the website you are hopefully on right now! Choose the free plan, since its.. free! Now tailor your experience, this is different for everyone!
+1. Make a **ACCOUNT** on github.com, AKA the website you are hopefully on right now! Choose the free plan, since its.. free! Now tailor your experience, this is different for everyone!
 2. **INSTALL GITHUB DESKTOP** from: desktop.github.com
-3. After installation, **RUN ** it.
+3. After installation, **RUN** it.
 4. Once it has opened, go into File > Options. Here, under GitHub.com, _**SIGN IN**_ with your GitHub account. (You might need to verify your account via email)
 5. Under _**FILE > OPTIONS**_ , go to the "Git" tab and type in your Display name, and email that you used for you Github account.
 6. Now back on GitHub.com, go to the [Repository](https://github.com/MadCoderr/Brackey-game-jam), and **FORK**
@@ -28,10 +28,11 @@
   * Check that GitHub Desktop has the right repository selected
   * That you actually saved in Unity
   * Anything else, consult Shahroon#8969 via Discord
-3. In the _**SUMMARY **_ input box, type a quick summary of your change, addition, or what you have done. This field is required. (If you want to type a more detailed explination. That goes in description) Now click _**Commit to master**_.
-4. _**OPTIONAL **_Your commit has now been made, but it has yet too be uploaded too GitHub. If you just wanted make this change for yourself, and not upload and make a PULL REQUEST too the official repository. Click Push Origin, or go under REPOSITORY > PUSH.
-5. Too make a **PULL REQUEST** go under _**BRANCH **_> _**CREATE PULL REQUEST**_, if you havent done step 4, you will get a box. Click Push commit. You will now be redirected to a website (Comparing Changes) If you would like to review your change, you can go through the changes here. Hopefully you wont get an error. And if all went well, it should say: Able to merge!
-6. _**CREATE PULL REQUEST!**_ You will now get another box, where you can type in Summary, and description. If you have multiple commits and/or changes. Please, please! Make a detailed description. Allow edits from maintainers, is _**REQUIRED **_too be checked. We will now get a notification, and your change will be review.
+3. In the _**SUMMARY**_ input box, type a quick summary of your change, addition, or what you have done. This field is required. (If you want to type a more detailed explination. That goes in description) Now click _**Commit to master**_.
+4. _**OPTIONAL**_Your commit has now been made, but it has yet too be uploaded too GitHub. If you just wanted make this change for yourself, and not upload and make a PULL REQUEST too the official repository. Click Push Origin, or go under REPOSITORY > PUSH.
+5. Too make a **PULL REQUEST** go under _**BRANCH**_> _**CREATE PULL REQUEST**_, if you havent done step 4, you will get a box. Click Push commit. You will now be redirected to a website (Comparing Changes) If you would like to review your change, you can go through the changes here. Hopefully you wont get an error. And if all went well, it should say: Able to merge!
+6. _**CREATE PULL REQUEST!**_ You will now get another box, where you can type in Summary, and description. If you have multiple commits and/or changes. Please, please! Make a detailed description. Allow edits from maintainers, 
+is _**REQUIRED**_ too be checked. We will now get a notification, and your change will be review.
 
 
 
